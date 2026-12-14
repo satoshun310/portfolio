@@ -282,7 +282,15 @@ main .container.works .inner .wrap .main .content .js-reveal-img.is-visible {
 	opacity:1;
 	transform:translateY(0) rotate(0deg) scale(1);
 }
-main .container.works .inner .wrap .main .content img {margin:0 0 35px;}
+main .container.works .inner .wrap .main .content .js-reveal-img img {margin:0 0 35px;}
+main .container.works .inner .wrap .main .content .js-reveal-img:has(.work-link) img {margin:0;}
+main .container.works .inner .wrap .main .content .js-reveal-img .work-link {
+	width:fit-content;
+	display:flex;
+	justify-content: right;
+	margin:0 0 0 auto;
+    color:#a4a6a8;
+}
 main .container.works .inner .wrap .main .content .info {
 	display:flex;
 	justify-content:space-between;
@@ -468,7 +476,7 @@ footer .wrap .mail {
 		font-size:5.8vw;
 		line-height:1.4;
 	}
-	main .container.works .inner .wrap .main .content img {margin:0 0 5.4vw;}
+	main .container.works .inner .wrap .main .content .js-reveal-img img {margin:0 0 5.4vw;}
 	main .container.works .inner .wrap .main .content .info {flex-direction:column;}
 	main .container.works .inner .wrap .main .content .info dt {
 		font-size:4.8vw;
